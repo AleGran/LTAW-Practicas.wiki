@@ -1,4 +1,4 @@
-Situar aquí enlace a la página principal
+(https://github.com/AleGran/LTAW-Practicas/wiki)
 
 ## Documentación
 
