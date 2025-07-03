@@ -1,9 +1,9 @@
 # Wiki de documentación de prácticas de LTAW
-
+Bienvenidos a la wiki de documentación de prácticas de la asignatura de Laboratorios de Tecnologías Audiovisuales en la Web de Alejando Grande García
 ## Índice.
-* [CV]
-* [Enlaces]
-* [Licencia]
+* [CV](https://github.com/AleGran/LTAW-Practicas/wiki#Índice)
+* [Enlaces](https://github.com/AleGran/LTAW-Practicas/wiki#Enlaces)
+* [Licencia](https://github.com/AleGran/LTAW-Practicas/wiki#Licencia)
 ## CV.
 ### Alejandro Grande García.
 * Ingeniero en Sistemas Audiovisuales y Multimedia.
