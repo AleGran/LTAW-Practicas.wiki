@@ -1,12 +1,19 @@
-Por hacer:
+# Wiki de documentación de prácticas de LTAW
 
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras 
-páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, 
-periféricos...
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información 
-contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. 
-(Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+## Índice.
+* [CV]
+* [Enlaces]
+* [Licencia]
+## CV.
+### Alejandro Grande García.
+* Ingeniero en Sistemas Audiovisuales y Multimedia.
+* 24 años.
+* Madrid, España.
+
+## Enlaces.
+* [Universidad Rey Juan Carlos](https://www.urjc.es)
+* [Escuela de Ingeniería de Fuenlabrada](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)
+* [Página principal de la asignatura](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki)
+
+## Licencia.
+![](https://github.com/AleGran/LTAW-Practicas/blob/main/P0/CC_BY-SA_icon.png)
